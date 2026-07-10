@@ -1,0 +1,1 @@
+﻿package com.cognizant.inventory; import org.springframework.web.bind.annotation.*; import java.util.*; @RestController @RequestMapping("/inventory") public class InventoryController { @GetMapping("/{productId}") public Map<String,Object> stock(@PathVariable int productId){ return Map.of("productId", productId, "available", productId == 1 ? 50 : 75); } }

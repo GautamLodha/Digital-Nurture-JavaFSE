@@ -1,0 +1,1 @@
+﻿package com.cognizant.resource; import org.springframework.security.core.Authentication; import org.springframework.web.bind.annotation.*; import java.util.*; @RestController public class ResourceController { @GetMapping("/secure/accounts") public Map<String,Object> secure(Authentication auth){ return Map.of("principal", auth.getName(), "data", "protected account data"); } }

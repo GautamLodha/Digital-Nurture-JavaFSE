@@ -1,0 +1,1 @@
+﻿package com.cognizant.gateway; import org.springframework.web.bind.annotation.*; import java.util.*; @RestController public class GatewaySupportController { @GetMapping("/fallback/catalog") public Map<String,String> fallback(){ return Map.of("message", "catalog fallback response"); } }
