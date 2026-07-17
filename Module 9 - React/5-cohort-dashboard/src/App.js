@@ -1,0 +1,1 @@
+import CohortData from './Cohort'; import CohortDetails from './CohortDetails'; function App(){ return <div className="App"><h1>Cohort Details</h1>{CohortData.map(c=><CohortDetails key={c.id} cohort={c} />)}</div>; } export default App;

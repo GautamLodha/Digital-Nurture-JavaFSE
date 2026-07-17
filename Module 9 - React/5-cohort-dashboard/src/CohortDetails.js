@@ -1,0 +1,1 @@
+import styles from './CohortDetails.module.css'; function CohortDetails({cohort}){ const color = cohort.status === 'ongoing' ? 'green' : 'blue'; return <div className={styles.box}><h3 style={{color}}>{cohort.name}</h3><p>Status: {cohort.status}</p><p>Start Date: {cohort.startDate}</p><p>Coach: {cohort.coach}</p></div>; } export default CohortDetails;

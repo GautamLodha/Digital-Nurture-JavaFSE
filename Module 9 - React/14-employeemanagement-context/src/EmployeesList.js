@@ -1,0 +1,1 @@
+import EmployeeCard from './EmployeeCard'; const employees=[{id:1,name:'John',role:'Developer'},{id:2,name:'Mary',role:'Tester'}]; function EmployeesList(){ return <div>{employees.map(e=><EmployeeCard key={e.id} employee={e} />)}</div>; } export default EmployeesList;

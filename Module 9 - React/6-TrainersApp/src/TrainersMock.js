@@ -1,0 +1,1 @@
+import Trainer from './Trainer'; const trainers=[new Trainer(1,'John','john@cts.com','9999999999','React',['JSX','Router']),new Trainer(2,'Mary','mary@cts.com','8888888888','Java',['Spring','REST']),new Trainer(3,'Arun','arun@cts.com','7777777777','Angular',['Components','RxJS'])]; export default trainers;

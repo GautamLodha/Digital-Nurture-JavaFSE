@@ -1,0 +1,1 @@
+import '../Stylesheets/mystyle.css'; function CalculateScore(props){ const average = props.Total / props.Goal; return <div className="score-card"><h1>Student Details</h1><p><b>Name:</b> {props.Name}</p><p><b>School:</b> {props.School}</p><p><b>Total:</b> {props.Total}</p><p><b>Average:</b> {average.toFixed(2)}</p></div>; } export default CalculateScore;

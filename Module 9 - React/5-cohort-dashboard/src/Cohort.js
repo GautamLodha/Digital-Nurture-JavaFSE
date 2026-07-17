@@ -1,0 +1,1 @@
+const CohortData=[{id:1,name:'ReactJS',status:'ongoing',startDate:'01-Jul-2026',coach:'John'},{id:2,name:'Angular',status:'completed',startDate:'01-Jun-2026',coach:'Mary'}]; export default CohortData;

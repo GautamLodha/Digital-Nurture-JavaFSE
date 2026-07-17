@@ -1,0 +1,1 @@
+function IndianPlayers(){ const team=['Sachin','Dhoni','Virat','Rohit','Yuvraj']; const [first,,third]=team; return <div><h1>Indian Players</h1><p>First: {first}</p><p>Third: {third}</p>{team.map(player=><p key={player}>{player}</p>)}</div>; } export default IndianPlayers;

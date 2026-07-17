@@ -1,0 +1,1 @@
+import ThemeContext from './ThemeContext'; function EmployeeCard({employee}){ return <ThemeContext.Consumer>{theme=><div><h2>{employee.name}</h2><p>{employee.role}</p><button className={theme}>{theme} button</button></div>}</ThemeContext.Consumer>; } export default EmployeeCard;

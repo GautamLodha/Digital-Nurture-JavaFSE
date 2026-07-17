@@ -1,0 +1,1 @@
+import axios from 'axios'; import GitClient from './GitClient'; jest.mock('axios'); test('should return repository names for techiesyed', async () => { axios.get.mockResolvedValue({data:[{name:'repo-one'},{name:'repo-two'}]}); const repos = await GitClient.getRepositories('techiesyed'); expect(repos).toEqual(['repo-one','repo-two']); });
