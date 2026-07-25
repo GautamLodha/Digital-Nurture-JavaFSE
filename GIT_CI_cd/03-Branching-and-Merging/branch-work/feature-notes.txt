@@ -1,0 +1,2 @@
+This file represents work completed on the GitNewBranch branch.
+It is used to demonstrate branch creation, commit, comparison and merge.

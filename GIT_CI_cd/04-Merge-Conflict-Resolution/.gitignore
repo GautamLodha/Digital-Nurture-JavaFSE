@@ -1,0 +1,6 @@
+# Merge backup files
+*.orig
+*.BACKUP.*
+*.BASE.*
+*.LOCAL.*
+*.REMOTE.*
